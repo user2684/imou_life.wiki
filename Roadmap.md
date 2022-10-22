@@ -5,6 +5,7 @@ Priority 1:
 - Add "storage left" sensor
 - Add button for manually refreshing the device data
 - Redact device id and entry id from diagnostic
+- Diagnostic for discovered devices
 
 Priority 2:
 - Investigate how to support additional Imou devices (e.g. vacuum cleaner)
