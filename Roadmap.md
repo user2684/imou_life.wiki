@@ -1,4 +1,5 @@
 Priority 1:
+- Support white light on motion switch
 - Add night vision mode switch
 - Handle push notifications for alarms
 - Add "storage left" sensor
