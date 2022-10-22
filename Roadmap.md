@@ -6,6 +6,7 @@ Priority 1:
 - Redact device id and entry id from diagnostic
 
 Priority 2:
+- Investigate how to support additional Imou devices (e.g. vacuum cleaner)
 - Improve switch description
 - Provide additional documentation of the different switches
 - Introduce translations
