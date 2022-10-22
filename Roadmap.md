@@ -1,12 +1,12 @@
 
 ***
 Priority 1:
-- [ ] Support white light on motion switch
+- [x] Support white light on motion switch
 - [ ] Add night vision mode switch
 - [ ] Handle push notifications for alarms
-- [ ] Add "storage left" sensor
+- [x] Add "storage left" sensor
 - [ ] Add button for manually refreshing the device data
-- [ ] Redact device id and entry id from diagnostic
+- [x] Redact device id and entry id from diagnostic
 - [ ] Diagnostic for discovered devices
 
 Priority 2:
