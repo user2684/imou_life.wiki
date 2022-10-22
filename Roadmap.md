@@ -1,0 +1,11 @@
+Priority 1:
+- Add night vision mode switch
+- Handle push notifications for alarms
+- Add "storage left" sensor
+- Add button for manually refreshing the device data
+- Redact device id and entry id from diagnostic
+
+Priority 2:
+- Improve switch description
+- Provide additional documentation of the different switches
+- Introduce translations
