@@ -8,6 +8,7 @@ Priority 1:
 - [ ] Add button for manually refreshing the device data
 - [x] Redact device id and entry id from diagnostic
 - [ ] Diagnostic for discovered devices
+- [ ] Toggle Siren
 
 Priority 2:
 - [ ] Investigate how to support additional Imou devices (e.g. vacuum cleaner)
