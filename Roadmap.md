@@ -1,5 +1,7 @@
 Priority 1:
 - [ ] Fix push notifications for alarms
+- [ ] Update README for HACS default repository
+- [ ] Add roadmap link to README
 - [ ] Add button for manually refreshing the device data
 - [ ] Toggle Siren
 - [ ] Fix storage left without SD card 
