@@ -1,5 +1,3 @@
-
-***
 Priority 1:
 - [ ] Fix push notifications for alarms
 - [ ] Add button for manually refreshing the device data
@@ -13,8 +11,8 @@ Priority 2:
 - [ ] Diagnostic for discovered devices
 - [ ] Translations
 - [ ] Investigate how to support additional Imou devices (e.g. vacuum cleaner)
+
+Priority 3:
 - [ ] Improve switch description
 - [ ] Provide additional documentation of the different switches
-
-Priority 2:
 - [ ] Download / Stream recordings
