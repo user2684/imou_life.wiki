@@ -1,5 +1,5 @@
 This table lists all the Imou models which have been tested and if they are working or not with the integration.
-Please report any 
+Please report any new model or comment to the list below [here](https://github.com/user2684/imou_life/issues/53).
 
 | Device Type  | Model Name  | Model ID | Working| Link | Notes
 |:---:| ------------- |---- |:---: | ------------- | --- | 
