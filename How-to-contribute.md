@@ -1,6 +1,6 @@
 You are more than welcome to contribute to this project!
 
-## How to contribute
+## Where to contribute
 
 Github is used to host code, to track issues and feature requests, as well as accept pull requests.
 Pull requests are the best way to propose changes to the codebase.
