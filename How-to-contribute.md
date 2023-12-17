@@ -13,6 +13,7 @@ The integration follows [Home Assistant best practice](https://developers.home-a
 
 As a rule of thumb, whatever requires interaction with the device or with the abstract classes (devices, sensors, etc.) goes into imouapi, whatever instead requires interaction with the Home Assistant framework, goes into imou_life.
 
+## Setting up a test environment
 
 In order to test the integration you may want to setup a Home Assistant Developer Environment by going through the following steps:
 
