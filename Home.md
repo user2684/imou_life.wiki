@@ -1,5 +1,5 @@
 For end users:
-- List of supported models
+- [Supported Models](https://github.com/user2684/imou_life/wiki/Supported-models)
 
 For contributors:
 
