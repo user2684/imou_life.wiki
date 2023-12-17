@@ -1,0 +1,23 @@
+This page details the steps maintainers have to go through in order to release a new version of the imouapi library and imou_life Home Assistant integration.
+
+## imouapi
+* Modify CHANGELOG
+* Run `git add .`
+* Run `git commit -m"Release 1.0.7"`
+* Run `poetry run tox`
+* Run `poetry run bump2version patch`
+* Run `git push origin master`
+* Run `git push -f --tags`
+
+## imou_life
+* Run `git pull`
+* Modify CHANGELOG
+* Update documentation
+* Run `pytest tests`
+* Increment version in manifest and in requirements_test.txt
+* Run `git add .`
+* Run `git commit -m"Release 1.0.7"`
+* Run `git push origin master`
+* Trigger release workflow
+* Review draft release
+* Review roadmap
