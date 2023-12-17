@@ -1,7 +1,18 @@
 You are more than welcome to contribute to this project!
 
+## How to contribute
+
 Github is used to host code, to track issues and feature requests, as well as accept pull requests.
 Pull requests are the best way to propose changes to the codebase.
+
+## How the code is structured
+
+The integration follows [Home Assistant best practice](https://developers.home-assistant.io/docs/development_index/). As a matter of fact there are two components:
+* [imouapi](https://github.com/user2684/imouapi): which provides classes for both low level API interaction as well as device and sensors abstractions. Full documentation [here](https://user2684.github.io/imouapi/).
+* [imou_life](https://github.com/user2684/imou_life): the Home Assistant integration itself which leverages imouapi for interacting with the devices.
+
+As a rule of thumb, whatever requires interaction with the device or with the abstract classes (devices, sensors, etc.) goes into imouapi, whatever instead requires interaction with the Home Assistant framework, goes into imou_life.
+
 
 In order to test the integration you may want to setup a Home Assistant Developer Environment by going through the following steps:
 
