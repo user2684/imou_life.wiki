@@ -16,9 +16,10 @@ This page details the steps maintainers have to go through in order to release a
 * Modify CHANGELOG
 * Update documentation in the README file
 * Setup the test environment with `pip install pytest_homeassistant_custom_component`
-* Run `pytest tests`
+* Run `pytest --asyncio-mode=auto tests`
 * Increment version in manifest and in requirements_test.txt
 * Run `git add .`
+* Run Home Assistant and check the integration is working fine
 * Run `git commit -m"Release 1.0.7"`
 * Run `git push origin master`
 * Trigger release workflow
