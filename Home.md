@@ -1,5 +1,6 @@
 ## For end users
 - [Supported Models](https://github.com/user2684/imou_life/wiki/Supported-models)
+- [Reverse proxy configuration for push notifications](https://github.com/user2684/imou_life/wiki/Reverse-proxy-configuration-for-push-notifications)
 
 ## For contributors
 - [How to contribute](https://github.com/user2684/imou_life/wiki/How-to-contribute)
