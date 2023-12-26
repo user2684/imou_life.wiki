@@ -14,7 +14,7 @@ This page details the steps maintainers have to go through in order to release a
 ## imou_life
 * Run `git pull`
 * Modify CHANGELOG
-* Update documentation
+* Update documentation in the README file
 * Setup the test environment with `pip install pytest_homeassistant_custom_component`
 * Run `pytest tests`
 * Increment version in manifest and in requirements_test.txt
