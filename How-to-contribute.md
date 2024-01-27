@@ -28,7 +28,7 @@ In order to test the integration you may want to setup a Home Assistant Develope
   - `mkdir imou`
   - `git clone https://github.com/user2684/imouapi`
   - `git clone https://github.com/user2684/imou_life`
-- Install build/test dependencies: `pip install poetry tox bump2version`
+- Install build/test dependencies: `pip install poetry tox bump2version pytest pytest_homeassistant_custom_component`
 - Optionally install the imouapi library if you need to test a new version of the library. Repeat this task every time you change something in the imouapi library
   - `pip install -e imouapi`
 - Optionally test if the imouapi library works correctly:
