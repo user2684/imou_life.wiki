@@ -23,6 +23,7 @@ In order to test the integration you may want to setup a Home Assistant Develope
   - Paste the URL of your forked repository in the link above to open it into VSCode devcontainer
 - Run Home Assistant by clicking on "Run and Debug" in VSCode. The first time run "Home Assistant" tasks, the following tasks you may want to run "Home Assistant (skip pip)", especially if you are testing a manually installed imouapi version
 - The first time is run, all the dependencies are download and you are asked to create a user. Create new user, for example: admin/admin
+- Home Assistant interface can be accessed via http://localhost:8123
 - Fork the repositories and clone them inside the devcontainer:
   - `mkdir imou`
   - `git clone https://github.com/user2684/imouapi`
