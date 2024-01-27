@@ -28,6 +28,7 @@ In order to test the integration you may want to setup a Home Assistant Develope
   - `mkdir imou`
   - `git clone https://github.com/user2684/imouapi`
   - `git clone https://github.com/user2684/imou_life`
+- Install dependencies: `pip install poetry`
 - Install the imouapi library. Repeat this task every time you change something in the imouapi library
   - `pip install -e imouapi`
 - Optionally test if the imouapi library works correctly:
