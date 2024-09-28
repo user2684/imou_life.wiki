@@ -17,3 +17,9 @@ Comment: This is mostly seen when trying to load the preview of a shared device 
 Problem: PTZ location service not working and `APIError: 40999: Unknown error` messages in the logs
 
 Comment: Some models may have limitations and the Imou service does not support specific commands. May be worth using the ONVIF integration integration instead for this specific use case which interacts directly with the camera on the local network
+
+### Motion sensor not showing up
+
+Problem: The motion sensor is not showing up with different error messages in the logs
+
+Comment: In some models this may randomly happen. No solution has been found so far
