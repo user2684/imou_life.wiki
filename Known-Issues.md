@@ -23,3 +23,10 @@ Comment: Some models may have limitations and the Imou service does not support 
 Problem: The motion sensor is not showing up with different error messages in the logs
 
 Comment: In some models this may randomly happen. No solution has been found so far
+
+### Camera preview not working
+
+Problem: The video preview does not work and there are messages like `InvalidResponse: unable to retrieve image from` in the logs
+
+Comment: The way the functionality works is the following: we request a snapshot to the remote Imou service, a url is returned upon the request is made
+the snapshot is taken and saved, we retrieve the snapshot from the url. This process is not synchronous so it can take a while for the image to be made available at the url. Try increasing or setting  to 10 seconds the value of "Wait before downloading camera snapshot" in the "Options" of the Home Assistant integration.
