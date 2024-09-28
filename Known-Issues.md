@@ -11,3 +11,9 @@ Comment: This is due to the way Imou handles specific camera models, maybe diffe
 Problem: Video preview is not available resulting in a `NotAuthorized: OP1009: No right, cannot operate` error in the logs
 
 Comment: This is mostly seen when trying to load the preview of a shared device (e.g. a camera which has been shared from another account). Most likely the Imou Life app in this scenario used an undocumented API we were not able to identify.
+
+### PTZ location not working in some models
+
+Problem: PTZ location service not working and `APIError: 40999: Unknown error` messages in the logs
+
+Comment: Some models may have limitations and the Imou service does not support specific commands. May be worth using the ONVIF integration integration instead for this specific use case which interacts directly with the camera on the local network
