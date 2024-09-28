@@ -6,3 +6,8 @@ Problem: The video stream is not working. You may get a `unable to get live stre
 
 Comment: This is due to the way Imou handles specific camera models, maybe different APIs are used, not much we can do since a server side error.
 
+### Video Preview is not available
+
+Problem: Video preview is not available resulting in a `NotAuthorized: OP1009: No right, cannot operate` error in the logs
+
+Comment: This is mostly seen when trying to load the preview of a shared device (e.g. a camera which has been shared from another account). Most likely the Imou Life app in this scenario used an undocumented API we were not able to identify.
