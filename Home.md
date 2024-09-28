@@ -2,6 +2,7 @@
 - [Supported Models](https://github.com/user2684/imou_life/wiki/Supported-models)
 - [Imou API usage restrictions](https://github.com/user2684/imou_life/wiki/Imou-API-usage-restrictions)
 - [I would like to have support for this new model](https://github.com/user2684/imou_life/wiki/I-would-like-to-have-support-for-this-new-model)
+- [Known Issues](https://github.com/user2684/imou_life/wiki/Known-Issues)
 - [Reverse proxy configuration for push notifications](https://github.com/user2684/imou_life/wiki/Reverse-proxy-configuration-for-push-notifications)
 
 ## For contributors
