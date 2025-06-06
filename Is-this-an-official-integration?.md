@@ -1,11 +1,7 @@
-**This integration is NOT supported or officially released by Imou or linked in any way to Imou**.
+**PLEASE NOTE this is an UNOFFICIAL integration, NOT supported or validated by Imou or linked in any way to Imou**.
 
-It is the result of the analysis of the [public documentation](https://open.imoulife.com/book/start.html) released by Imou for its open platform.
+It is the result of the analysis of the [public documentation](https://open.imoulife.com/book/start.html) released by Imou for its open platform and created before the vendor published its own official Home Assistant integration. Since it is based on information no more updated since 2021 it may not fully work with the most recent devices and there is no way to support newer models since the documentation of the most recent APIs has not been made public by the vendor. 
 
-**Starting from October 2024, Imou released an official Home Assistant integration**. The integration is available for download [here](https://open.imoulife.com/book/readme/upload.html). It got already a couple of updates since then.
+For the same reason, I have decided to **stop actively developing the integration**. No new functionalities will be added or bugs fixed since it would require a deep understanding of vendor's APIs which are not public and documented. However, I will keep the code updated to ensure it will continue to run smoothly on newer version of Home Assistant.
 
-Despite Imou official integration may look similar to this one, it is based on a different code and offers slightly different functionalities (more limited, at least at the time of writing). Additionally the polling interval cannot be configured so BEWARE that may consume quicker your credits. Nevertheless, being officially supported and written by the vendor, I do expect to behave better, especially with new camera models.  
-
-I am currently investigating if continuing to support this integration now that an official one is out still makes sense, especially with the [limited and outdated documentation](https://github.com/user2684/imou_life/wiki/I-would-like-to-have-support-for-this-new-model) available for new models. 
-
-For this reason, I'd invite whoever experiences issues with this integration to try the official and let me know if it solves the problem, so to understand if makes still sense to continue the development of this project.
+The official integration, supported by the vendor, is available for download [here](https://github.com/Imou-OpenPlatform/Imou-Home-Assistant).
